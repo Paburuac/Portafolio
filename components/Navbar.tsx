@@ -24,7 +24,7 @@ export default function Navbar() {
     >
       <div className="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between">
         <Link href="/" className="font-orbitron text-sm tracking-widest" style={{ color: "#4fc3f7" }}>
-          JARVIS<span style={{ color: "#e07b00" }}>.</span>PORTFOLIO
+          PORTFOLIO
         </Link>
 
         <ul className="hidden md:flex gap-6">
