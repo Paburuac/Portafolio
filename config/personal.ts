@@ -1,5 +1,5 @@
 export const personal = {
-  name: "Tu Nombre Completo",
+  name: "Pablo Astudillo Carter",
   title: "Analista Programador",
   subtitle: "Egresando de DuocUC, sede Viña del Mar",
   bio: `Desarrollador full stack apasionado por construir aplicaciones web
