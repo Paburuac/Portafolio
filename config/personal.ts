@@ -17,18 +17,18 @@ tecnologías actuales del ecosistema JavaScript y Python.`,
 
 export const skills = {
   languages: [
-    { name: "JavaScript", level: "Avanzado", icon: "js" },
+    { name: "JavaScript", level: "Intermedio", icon: "js" },
     { name: "TypeScript", level: "Intermedio", icon: "ts" },
     { name: "Python", level: "Intermedio", icon: "python" },
     { name: "SQL", level: "Intermedio", icon: "sql" },
-    { name: "HTML / CSS", level: "Avanzado", icon: "html" },
+    { name: "HTML / CSS", level: "Intermedio", icon: "html" },
   ],
   frameworks: [
-    { name: "Next.js", level: "Avanzado", icon: "nextjs" },
-    { name: "React", level: "Avanzado", icon: "react" },
+    { name: "Next.js", level: "Intermedio", icon: "nextjs" },
+    { name: "React", level: "Intermedio", icon: "react" },
     { name: "Node.js", level: "Intermedio", icon: "nodejs" },
     { name: "Express", level: "Intermedio", icon: "express" },
-    { name: "Tailwind CSS", level: "Avanzado", icon: "tailwind" },
+    { name: "Tailwind CSS", level: "Intermedio", icon: "tailwind" },
   ],
   tools: [
     { name: "Git / GitHub", icon: "github" },
